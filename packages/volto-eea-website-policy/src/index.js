@@ -154,7 +154,7 @@ const applyConfig = (config) => {
       menuItemColumns: ['three wide column', 'nine wide column'],
       hideChildrenFromNavigation: false,
     },
-    '/en/countries': {
+    '/en/network': {
       menuItemColumns: ['eight wide column', 'four wide column'],
       menuItemChildrenListColumns: [5, 2],
       appendExtraMenuItemsToLastColumn: true,
